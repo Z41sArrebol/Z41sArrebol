@@ -4,10 +4,6 @@
 
 Building clean tools, exploring AI, and chasing night skies.
 
-[![GitHub Roast](https://ghfind.com/api/card/mini/Z41sArrebol?variant=radar&lang=en)](https://ghfind.com/u/Z41sArrebol?ref=badge)
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Z41sArrebol&show_icons=true&include_all_commits=true&count_private=true&theme=dark_github)
-
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org)
