@@ -1,9 +1,7 @@
 
 ## Links
 
-- Blog: [z41sarrebol.cn](https://z41sarrebol.cn)
-- Photography: [photo.z41sarrebol.cn](https://photo.z41sarrebol.cn)
-- GitHub: [Z41sArrebol](https://github.com/Z41sArrebol)
+- Blog: [z41sarrebol.cn](https://z41sarrebol.cn) Photography: [photo.z41sarrebol.cn](https://photo.z41sarrebol.cn)  GitHub: [Z41sArrebol](https://github.com/Z41sArrebol)
 
 ## E-mail
 
