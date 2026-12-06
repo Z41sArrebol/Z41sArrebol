@@ -1,10 +1,6 @@
-
-### Links
-
-- Blog: [z41sarrebol.cn](https://z41sarrebol.cn) Photography: [photo.z41sarrebol.cn](https://photo.z41sarrebol.cn)  GitHub: [Z41sArrebol](https://github.com/Z41sArrebol)   E-mail [3402205659@qq.com](mailto:3402205659@qq.com)
-
-
 <div align="center">
+
+[Blog](https://z41sarrebol.cn) · [Photography](https://photo.z41sarrebol.cn) · [GitHub](https://github.com/Z41sArrebol) · [E-mail](mailto:3402205659@qq.com)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
