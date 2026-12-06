@@ -34,7 +34,7 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Z41sArrebol&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Z41sArrebol&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Z41sArrebol&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=30363d" alt="Most Used Languages" />
 </p>
 
