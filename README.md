@@ -1,45 +1,43 @@
-<h1 align="center">🌌 Z41sArrebol</h1>
+<div align="center">
 
-<p align="center">
-  <code>🎓 CS Student · 💻 Frontend → Exploring AI Applications & Deep Learning</code>
-</p>
+# Welcome to Z41sArrebol's Profile
 
-### 🛠️ Tech Stack & Tools
+Building clean tools, exploring AI, and chasing night skies.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+[![GitHub Roast](https://ghfind.com/api/card/mini/Z41sArrebol?variant=radar&lang=en)](https://ghfind.com/u/Z41sArrebol?ref=badge)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-</p>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Z41sArrebol&show_icons=true&include_all_commits=true&count_private=true&theme=dark_github)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" alt="Cursor" />
-</p>
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](https://www.python.org)
+[![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=000)](https://en.cppreference.com/w/c)
 
-## 📊 GitHub Analytics
+[![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=fff)](https://react.dev)
+[![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff)](https://astro.build)
+[![Vite](https://img.shields.io/badge/Vite-16171D?logo=vite&logoColor=AA3BFF)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-00BCFF?logo=tailwindcss&logoColor=fff)](https://tailwindcss.com)
+[![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=fff)](https://www.electronjs.org)
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Z41sArrebol&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Z41sArrebol&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=30363d" alt="Most Used Languages" />
-</p>
+[![Node.js](https://img.shields.io/badge/Node.js-026E00?logo=nodedotjs&logoColor=fff)](https://nodejs.org)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff)](https://pytorch.org)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000)](https://www.kernel.org)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=fff)](https://nginx.org)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](https://git-scm.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-161B22?logo=github&logoColor=fff)](https://github.com/Z41sArrebol)
+[![VS Code](https://img.shields.io/badge/VS_Code-0078D4?logo=visualstudiocode&logoColor=fff)](https://code.visualstudio.com)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=fff)](https://claude.ai)
+[![Cursor](https://img.shields.io/badge/Cursor-000000?logo=cursor&logoColor=fff)](https://cursor.com)
+
+</div>
 
 ## Links
 
 - Blog: [z41sarrebol.cn](https://z41sarrebol.cn)
 - Photography: [photo.z41sarrebol.cn](https://photo.z41sarrebol.cn)
-- Email: [3402205659@qq.com](mailto:3402205659@qq.com)
+- GitHub: [Z41sArrebol](https://github.com/Z41sArrebol)
+
+## E-mail
+
+- [3402205659@qq.com](mailto:3402205659@qq.com)
