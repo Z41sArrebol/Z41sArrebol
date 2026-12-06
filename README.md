@@ -20,8 +20,4 @@ Solo travel, mountains, city nightscapes, stargazing, and badminton.
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,astro,vite,nodejs,py,c,git,linux&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,astro,vite,nodejs,py,c,git,linux&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,astro,vite,nodejs,py,c,git,linux&theme=dark" height="34" alt="Tech Stack" />
-</picture>
+<img src="https://skillicons.dev/icons?i=ts,js,react,astro,vite,nodejs,py,c,git,linux" height="34" alt="Tech Stack" />
